@@ -7,10 +7,10 @@
 
 
 ## 2. MARCO TEÓRICO:
-### 2.1  Introducción a la Corriente y al Voltaje Alternos (CAPITULO 11)
+### 2.1  Inductores (CAPITULO 13)
 
 
-### 2.2  Capacitores (CAPITULO 12)
+### 2.2  Transformadores (CAPITULO 14)
 
 
 ## 3. EXPLICACIÓN Y RESOLUCIÓN DE EJERCICIOS:
