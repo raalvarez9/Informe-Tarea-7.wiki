@@ -2,9 +2,10 @@
 
 ## 1. OBJETIVOS:
 ### 1.1 Objetivo General:
-
+* Conocer y analizar temas sobre los inductores y transformadores mediante la utilización del libro de Floyd "Principios de Circuitos Eléctricos"
 ### 1.2 Objetivo Específico:
-
+* Resumir los capítulos trece y catorce del libro de Floyd "Principios de Circuitos Eléctricos", así, de esta forma se pueda comprender de una mejor manera los temas contenidos.
+* Aplicar los conocimientos adquiridos de inductores y transformadores para la resolución de los ejercicios propuestos por el libro de Floyd.
 
 ## 2. MARCO TEÓRICO:
 ### 2.1  Inductores (CAPITULO 13)
@@ -30,7 +31,7 @@
 ## 4. VIDEO:
 
 ## 5. CONCLUSIONES:
-
+* 
 
 ## 6. BIBLIOGRAFÍA
 Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
