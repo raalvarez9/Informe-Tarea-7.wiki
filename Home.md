@@ -31,7 +31,8 @@
 ## 4. VIDEO:
 
 ## 5. CONCLUSIONES:
-* 
+* Tenemos que una carga conectada a través del devanado secundario de un transformador parece tener una resistencia que no es necesariamente igual a la resistencia real de la carga.
+* También se tiene que una aplicación de los transformadores se puede observar en la igualación de impedancia que consiste en la igualación de una resistencia de carga frente a una resistencia de fuente para así lograr una transferencia de potencia máxima.
 
 ## 6. BIBLIOGRAFÍA
 Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
