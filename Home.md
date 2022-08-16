@@ -29,6 +29,7 @@
 ## 3. EXPLICACIÓN Y RESOLUCIÓN DE EJERCICIOS:
 
 ## 4. VIDEO:
+https://www.youtube.com/watch?v=VZDm7jI3qHw
 
 ## 5. CONCLUSIONES:
 * Tenemos que una carga conectada a través del devanado secundario de un transformador parece tener una resistencia que no es necesariamente igual a la resistencia real de la carga.
