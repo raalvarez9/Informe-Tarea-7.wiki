@@ -158,8 +158,6 @@ L_T =100/2 mH=50 mH
 
 L_T =400/7 μH=57.14 μH
 
-SECCIÓN 13–4 Inductores en circuitos de cd
-
 20. Determine la constante de tiempo para cada una de las siguientes combinaciones RL dispuestas en serie:
 (a) R = 100 Ω, L= 100 μH.
 
