@@ -112,8 +112,9 @@ L_T=50.51 mH
 
 L_T=50/7 μH=7.14 μH
 
-Determine la inductancia total de cada circuito mostrado en la figura 13-46.
-imagen
+18. Determine la inductancia total de cada circuito mostrado en la figura 13-46.
+
+![image](https://user-images.githubusercontent.com/105696051/185469218-5c0ef168-dedd-4cd0-b8bd-08a237e48cc4.png)
 
 (a)
 
@@ -159,7 +160,7 @@ L_T =400/7 μH=57.14 μH
 
 SECCIÓN 13–4 Inductores en circuitos de cd
 
-Determine la constante de tiempo para cada una de las siguientes combinaciones RL dispuestas en serie:
+20. Determine la constante de tiempo para cada una de las siguientes combinaciones RL dispuestas en serie:
 (a) R = 100 Ω, L= 100 μH.
 
 T=L/R
@@ -192,8 +193,9 @@ T=(3 H)/(1500000 Ω)
 
 T=0.000002 s=2 μs
 
-En el circuito de la figura 13-48, al inicio no hay corriente. Determine el voltaje en el inductor en los siguientes instantes tras de que se cierra el interruptor:
-image
+22. En el circuito de la figura 13-48, al inicio no hay corriente. Determine el voltaje en el inductor en los siguientes instantes tras de que se cierra el interruptor:
+
+![image](https://user-images.githubusercontent.com/105696051/185469317-aa1f179a-d50b-428b-b586-ce4452724d30.png)
 
 (a)10 μs
 
@@ -265,29 +267,273 @@ v=15 V (e^((-50)/10))
 
 v= 0.101069 V
 
-Repita el problema 21 para los siguientes instantes:
-image
+24. Repita el problema 21 para los siguientes instantes:
 
-En la figura 13-48, ¿en qué momento luego de que se cierra el interruptor el voltaje llega a 5 V?
-image
+![image](https://user-images.githubusercontent.com/105696051/185469421-3553645a-5342-410b-ba4c-7e445dc388b0.png)
 
-image
+26. En la figura 13-48, ¿en qué momento luego de que se cierra el interruptor el voltaje llega a 5 V?
 
-Determine la constante de tiempo para el circuito de la figura 13-50.
-image
+![image](https://user-images.githubusercontent.com/105696051/185469492-9fb84e6c-319d-4123-9c80-34622a3fb147.png)
 
-image
+![image](https://user-images.githubusercontent.com/105696051/185469519-5f69fe06-8f3e-4dc0-a8e4-b42c9a607a1e.png)
 
-Para el circuito de la figura 13-50, suponga que el interruptor estuvo cerrado por más de 5Ƭ y se abre. ¿Cuál es la corriente en el inductor 1.0 µs después de que se abre el interruptor?
-image
+28. Determine la constante de tiempo para el circuito de la figura 13-50.
+
+![image](https://user-images.githubusercontent.com/105696051/185469559-50cb8bb8-d4c3-400f-a59e-f4b430d07b0a.png)
+
+![image](https://user-images.githubusercontent.com/105696051/185469602-d0f57d9d-8799-4d52-a29c-72b1411f9d49.png)
+
+30. Para el circuito de la figura 13-50, suponga que el interruptor estuvo cerrado por más de 5Ƭ y se abre. ¿Cuál es la corriente en el inductor 1.0 µs después de que se abre el interruptor?
+
+![image](https://user-images.githubusercontent.com/105696051/185469640-939af042-1dd4-4403-b9f0-7ed9d96a1627.png)
 
 La corriente final es:
 
-image
+![image](https://user-images.githubusercontent.com/105696051/185469690-205c429e-a9c0-4cf0-a001-86c3f28d006f.png)
 
 La corriente en el instante 1.0 µs
 
-image
+![image](https://user-images.githubusercontent.com/105696051/185469728-e652eeab-f378-4ae5-b83d-a5d776233f15.png)
+
+32. Determine la reactancia total para cada circuito de la figura 13-47 cuando se aplica voltaje a una frecuencia de 400 Hz.
+
+![image](https://user-images.githubusercontent.com/105696051/185469996-8d19362c-88f2-4a9a-b328-952eeb38f9d3.png)
+
+Para el circuito a:
+
+LT = 33.33 + 24 = 57.33 mH
+
+XL = 2πfL = 2π * 400Hz * 57.33mH = 144 Ω
+
+Para el circuito b:
+
+LT = 4mH
+
+XL = 2πfL = 2π * 400Hz * 4mH = 10 Ω
+
+Para el circuito c:
+
+LT = 1.33 + 4 = 5.33 mH
+
+XL = 2πfL = 2π * 400Hz * 5.33mH = 13.4 Ω
+
+34. ¿Qué frecuencia producirá una corriente rms total de 500 mA en cada circuito de la figura 13-47 con un voltaje de entrada rms de 10 V?
+
+![image](https://user-images.githubusercontent.com/105696051/185470055-764b368b-5427-4902-a747-205901176e15.png)
+
+![image](https://user-images.githubusercontent.com/105696051/185470073-c6d9d59a-dc70-4779-b7b5-1042dfc88b6c.png)
+
+Para el circuito a:
+
+![image](https://user-images.githubusercontent.com/105696051/185470096-b93eda04-beb5-4093-b2db-eecc42c6162a.png)
+
+Para el circuito b:
+
+![image](https://user-images.githubusercontent.com/105696051/185470112-8a3c6ffa-4104-469e-b12b-48702f4339f8.png)
+
+Para el circuito c:
+
+![image](https://user-images.githubusercontent.com/105696051/185470142-e5c87474-1e9c-4031-a7f2-8ab3394d9713.png)
+
+36. Determine IL2 en la figura 13-52.
+
+![image](https://user-images.githubusercontent.com/105696051/185470209-689a6a6f-39a6-49a7-b284-39f275a525f3.png)
+
+![image](https://user-images.githubusercontent.com/105696051/185470225-24c7bdb9-8b9b-4cfa-a402-2beb28cb103e.png)
+
+### 3.2 Capitulo 14
+
+2. ¿Cuál es la inductancia mutua cuando k = 0.75, L1 = 1 µH, y L2 = 4 µH?
+
+![image](https://user-images.githubusercontent.com/105696051/185470484-2ff56129-7da6-4edb-a796-fe2bb1af8fe0.png)
+
+4. ¿Cuál es la relación de vueltas de un transformador con 250 vueltas en el primario y 1000 en el secundario? ¿Cuál es la relación de vueltas cuando el devanado primario tiene 400 vueltas y el secundario 100?
+
+![image](https://user-images.githubusercontent.com/105696051/185470546-9e1b081e-ddcb-494a-8163-c3e11a2e28b9.png)
+
+6. Para cada transformador de la figura 14-42, trace el voltaje secundario que muestre su relación con el voltaje primario. Indique también la amplitud.
+
+![image](https://user-images.githubusercontent.com/105696051/185470609-53d27175-069e-4802-a824-1f14f72fa88a.png)
+
+Respuesta
+
+(a) 00 V rms; en fase
+
+(b) 100 V rms; desfasado
+
+(c) 20 V rms; desfasado
+
+8. El devanado primario de un transformador tiene 120 V de ca a través de él. ¿Cuál es el voltaje secundario si la relación de vueltas es de 5?
+
+![image](https://user-images.githubusercontent.com/105696051/185470667-9b1c86d4-0667-480c-adae-cb1fe9b734d4.png)
+
+10. Para reducir 120 V a 30 V, ¿cuál debe ser la relación de vueltas?
+
+![image](https://user-images.githubusercontent.com/105696051/185470683-1d3301fb-735c-4469-9b98-7fd7c41344d1.png)
+
+12. ¿Cuántos volts primarios se deben aplicar a un transformador que tiene relación de vueltas de 0.1 para obtener un voltaje secundario de 6 V de ca?
+
+Vsec = nVpri
+
+6V = 0.1xVpri
+
+Vpri = 6V/0.1
+
+Vpri = 60V
+
+14. Determine las lecturas de medidor no especificadas en la figura 14-44
+
+![image](https://user-images.githubusercontent.com/105696051/185470834-23157b7c-da27-4404-a440-31682545403e.png)
+
+Respuesta
+
+(a) Vsec = nVpri
+
+Vsec = (1/10)100
+
+(a) = 10V
+
+(b) Vsec = nVpri
+
+12 = (1/20)Vpri
+
+Vpri = 12x20
+
+(b) = 240V
+
+16. Determine las siguientes cantidades en la figura 14-46.
+(a) Corriente primaria (b) Corriente secundaria
+(c) Voltaje secundario (d) Potencia en la carga
+
+![image](https://user-images.githubusercontent.com/105696051/185471107-b3c236e1-399d-449c-b1e6-34a8669f504c.png)
+
+(a)
+
+Ipr/Ise=n
+Ipr=(1/2)*50mA
+Ipr = 25 mA
+
+(b)
+
+Isec=(1/n)Iri
+Isec=(2) 25 mA
+Isec=50 mA
+
+(c)
+
+Vse/Vpr=Nse/Np
+Vse=(Nse/Np)*Vpr
+Vse=(1/2)*30
+Vse = 15V
+
+(d)
+
+P=V*I
+P= 30 * 25mA
+P= 750 mW
+
+18. ¿Cuál debe ser la relación de vueltas en la figura 14-48 para reflejar 300 Æ en el circuito primario?
+
+![image](https://user-images.githubusercontent.com/105696051/185471209-ba432878-2888-4efa-8b6f-8d2d3bde603b.png)
+
+Rpri = (1/n)^2 x RL
+300 = (1/n)^2 x 1000
+300 = 1000/n^2
+n^2 = 10/3
+
+n = 1.83
+
+20. En la figura 14-49, ¿cuál es la potencia máxima que puede ser suministrada al altavoz de 4 Æ?
+
+![image](https://user-images.githubusercontent.com/105696051/185471265-db11e234-c8df-487e-8262-cf18b8b7a301.png)
+
+Ip = 25/16=1.56A Ps = VpIp Ps=25V1.56A Ps=39/4Ω Ps=9.76W
+
+22. En cierto transformador, la potencia de entrada al primario es de 100 W, Si se pierden 5.5 W en las resistencias de devanado, ¿cuál es la potencia de salida hacia la carga, omitiendo cualesquiera otras pérdidas?
+
+Ps=100w-5.5w
+
+Ps=94.5 W
+
+24. Determine el coeficiente de acoplamiento de un transformador en el cual un 2% del flujo total generado en el primario no pasa a través del secundario.
+100%-2%
+
+0.98
+
+26. ¿Qué potencia nominal en kVA se requiere para un transformador que debe manejar una corriente máxima de 10 A a través de la carga con un voltaje secundario de 2.5 kV?
+IL = Psec/Vsec
+10A = Psec/2.5KV
+Psec = 10A x 2.5KV
+
+Psec= 25KVA
+
+28. Determine cada uno de los voltajes desconocidos indicados en la figura 14-51.
+
+![image](https://user-images.githubusercontent.com/105696051/185471497-41f64880-b61c-4338-812b-67fbd18d1ec6.png)
+
+Vsec = nVpri
+
+V1 = 0.1(115)
+V1=11.5V
+
+V2 = 0.2(115)
+V1=23V
+
+V3 = 0.2(115)
+V1=23V
+
+V4 = V2 + V3
+V4 = 23 + 23
+V4 = 46 V
+
+30. Encuentre el voltaje secundario para cada uno de los autotransformadores mostrados en la figura 14-53.
+
+![image](https://user-images.githubusercontent.com/105696051/185471539-ce8114e1-b554-4d5f-b17b-f242cf120dcd.png)
+
+Vsec = nVpri
+
+(a)
+
+Vsec = 0.4(120)
+Vsec = 48V
+
+(b)
+
+Vsec = 5(5)
+Vsec = 25V
+
+32. Para el transformador cargado con tomas que muestra la figura 14-55, determine lo siguiente:
+
+![image](https://user-images.githubusercontent.com/105696051/185471608-7aacdb93-163b-4499-a881-2c36d2c193e9.png)
+
+(a) Todos los voltajes y corrientes presentes en la carga
+
+Vs/Vp = Ns/Np
+Vs=n*Vp
+Vs=(700/1200)*60 = 35v
+VRL=35v
+
+I=V/R = 35/12 = 2.91A
+IRL=2,92A
+
+Vc=n*Vp
+Vs=(300/1200)*60
+Vc=15v
+
+Ic=15/10
+Ic=1.5A
+
+(b) La resistencia reflejada en el primario
+
+Rp=(1/n)^2Rl
+Pp = (1/0.58)^212
+R=34.5
+
+34. ¿Qué es probable que suceda si el devanado primario de un transformador se pone en cortocircuito?
+Respuesta
+
+Se extrae corriente primaria en exceso, potencialmente se quema la fuente y/o el transformador a menos que se proteja el primario con un fusible.
+
 ## 4. VIDEO:
 https://www.youtube.com/watch?v=VZDm7jI3qHw
 
