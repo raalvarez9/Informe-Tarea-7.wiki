@@ -92,7 +92,8 @@ L_T=(5+10+20+40+80) μH
 L_T=155 μH
 
 14. Determine la inductancia total en la figura 13-44.
-imagen
+
+![image](https://user-images.githubusercontent.com/105696051/185456165-4b9c9be2-c4be-4c99-8781-c3a5268295c8.png)
 
 L_T=L_1+L_2+L_3+⋯+L_n
 
@@ -102,7 +103,7 @@ L_T=(50+0.5+0.01)mH
 
 L_T=50.51 mH
 
-Determine la inductancia total en paralelo para las siguientes bobinas dispuestas en paralelo: 75 μH, 50 μH, 25 μH, y 15 μH.
+16. Determine la inductancia total en paralelo para las siguientes bobinas dispuestas en paralelo: 75 μH, 50 μH, 25 μH, y 15 μH.
 1/L_T =1/L_1 +1/L_2 +1/L_3 +⋯+1/L_n
 
 1/L_T =1/75 μH+1/50 μH+1/25 μH+1/15 μH
